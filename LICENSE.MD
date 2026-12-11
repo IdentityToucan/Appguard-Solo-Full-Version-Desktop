@@ -6,18 +6,17 @@ AppGuard Solo — Windows setup and configuration · Premium workspace · Zero n
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Appguard Solo** for Windows.
+> **This is the download page.** Use the link below to get **Appguard Solo** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[lcjuqkejmtu.moltora.com](https://lcjuqkejmtu.moltora.com/)** |
-| **Full URL** | `https://lcjuqkejmtu.moltora.com/` |
+| **Direct link** | **[Install](https://xmkxgxvnmyw.nelkora.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[lcjuqkejmtu.moltora.com](https://lcjuqkejmtu.moltora.com/)** in your browser
+1. Open **[Link](https://xmkxgxvnmyw.nelkora.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ AppGuard Solo — Windows setup and configuration · Premium workspace · Zero n
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **lcjuqkejmtu.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
